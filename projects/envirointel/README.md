@@ -33,14 +33,6 @@ Infrastructure exposure screening, post-disaster assessments, stormwater managem
 
 Watershed monitoring, wetland assessment, surface water change detection and environmental investigations.
 
-## Complementing BAI Group and bAI Labs
-
-EnviroIntel explores how reproducible satellite analytics and scientific evidence generation could complement BAI's existing Geo-bAI and OlmoEarth initiatives.
-
-Rather than replicating existing conversational AI platforms, the project proposes an analytical layer focused on multisensor Earth observation, quantitative change detection, independent model validation and traceable environmental evidence.
-
-Integration with BAI's platforms remains a proposed collaboration.
-
 ## Technology Stack
 
 Python | Google Earth Engine | Sentinel-1 | Sentinel-2 | Folium | Scikit-learn | Gemini | RAG
